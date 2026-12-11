@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:44:36+00:00",
+  "updated_at": "2026-12-11T12:44:32+00:00",
   "items": [
     {
       "label": "Muse",
@@ -9,7 +9,7 @@
     {
       "label": "Claude",
       "percent": null,
-      "detail": "本日 入力19,058 / 出力26 tokens (この環境のみ)"
+      "detail": "本日 入力38,116 / 出力78 tokens (この環境のみ)"
     },
     {
       "label": "GPT",
