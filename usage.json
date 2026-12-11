@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-11T14:52:04+00:00",
+  "updated_at": "2026-12-12T00:22:54+09:00",
   "items": [
     {
       "label": "Muse",
-      "percent": 2.0,
+      "percent": 3.0,
       "detail": "週上限 / リセット Dec 18 at 12:03 AM JST"
     },
     {
       "label": "Claude",
       "percent": null,
-      "detail": "本日 入力38,116 / 出力78 tokens (この環境のみ)"
+      "detail": "本日 入力0 / 出力0 tokens (この環境のみ)"
     },
     {
       "label": "GPT",
