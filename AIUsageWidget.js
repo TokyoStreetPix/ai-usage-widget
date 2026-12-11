@@ -14,8 +14,8 @@ try {
     updated_at: "サンプル表示",
     items: [
       { label: "Muse", percent: 1, detail: "週上限" },
-      { label: "クロ (Claude)", percent: null, detail: "本日 入力19,058 / 出力26 tokens" },
-      { label: "ジー (GPT)", percent: 0, detail: "30日枠" },
+      { label: "Claude", percent: null, detail: "本日 入力19,058 / 出力26 tokens" },
+      { label: "GPT", percent: 0, detail: "30日枠" },
     ],
   };
 }
