@@ -1,0 +1,20 @@
+{
+  "updated_at": "2026-12-11T15:43:51+09:00",
+  "items": [
+    {
+      "label": "Muse",
+      "percent": 1.0,
+      "detail": "週上限 / リセット Dec 18 at 12:03 AM JST"
+    },
+    {
+      "label": "クロ (Claude)",
+      "percent": null,
+      "detail": "本日 入力19,058 / 出力26 tokens (この環境のみ)"
+    },
+    {
+      "label": "ジー (GPT)",
+      "percent": 0.0,
+      "detail": "30日枠 / リセット 01/10 (UTC)"
+    }
+  ]
+}
