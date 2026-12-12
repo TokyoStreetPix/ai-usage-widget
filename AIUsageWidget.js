@@ -16,19 +16,20 @@ try {
       { label: "Muse", percent: 1, detail: "週上限" },
       { label: "Claude", percent: null, detail: "本日 入力19,058 / 出力26 tokens" },
       { label: "GPT", percent: 0, detail: "30日枠" },
+      { label: "Gemini", percent: 1, detail: "週上限" },
     ],
   };
 }
 
 const widget = new ListWidget();
 widget.backgroundColor = new Color("#1c1c1e");
-widget.setPadding(14, 16, 14, 16);
+widget.setPadding(12, 16, 12, 16);
 
 const title = widget.addText("AI使用量");
 title.font = Font.boldSystemFont(15);
 title.textColor = Color.white();
 
-widget.addSpacer(8);
+widget.addSpacer(6);
 
 for (const item of data.items) {
   const row = widget.addStack();
@@ -65,7 +66,7 @@ for (const item of data.items) {
   detail.font = Font.systemFont(10);
   detail.textColor = new Color("#aeaeb2");
 
-  widget.addSpacer(8);
+  widget.addSpacer(6);
 }
 
 const updated = widget.addText(`更新: ${data.updated_at}`);
