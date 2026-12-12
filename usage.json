@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T13:44:32+00:00",
+  "updated_at": "2026-12-12T23:03:49+09:00",
   "items": [
     {
       "label": "Muse",
@@ -9,12 +9,17 @@
     {
       "label": "Claude",
       "percent": 0.0,
-      "detail": "週上限 / リセット Dec 18, 8pm (UTC)"
+      "detail": "週上限 / リセット Dec 19, 5am (Asia/Tokyo)"
     },
     {
       "label": "GPT",
       "percent": 0.0,
       "detail": "30日枠 / リセット 01/10 (UTC)"
+    },
+    {
+      "label": "Gemini",
+      "percent": 0.0,
+      "detail": "週上限 / リセット 12/19 23:02"
     }
   ]
 }
