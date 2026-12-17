@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-17T07:44:37+00:00",
+  "updated_at": "2026-12-17T08:44:35+00:00",
   "items": [
     {
       "label": "Muse",
-      "percent": 14.0,
+      "percent": 15.0,
       "detail": "週上限 / リセット Dec 18 at 12:03 AM JST"
     },
     {
       "label": "Claude",
-      "percent": 2.0,
+      "percent": 3.0,
       "detail": "週上限 / リセット Dec 18, 8pm (UTC)"
     },
     {
