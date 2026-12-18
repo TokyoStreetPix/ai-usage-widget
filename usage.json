@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:44:33+00:00",
+  "updated_at": "2026-12-18T13:44:34+00:00",
   "items": [
     {
       "label": "Muse",
@@ -8,8 +8,8 @@
     },
     {
       "label": "Claude",
-      "percent": 6.0,
-      "detail": "週上限 / リセット Dec 18, 8pm (UTC)"
+      "percent": null,
+      "detail": "本日 入力0 / 出力0 tokens (この環境のみ)"
     },
     {
       "label": "GPT",
