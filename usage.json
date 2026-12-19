@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19T13:44:34+00:00",
+  "updated_at": "2026-12-19T14:44:32+00:00",
   "items": [
     {
       "label": "Muse",
-      "percent": 3.0,
+      "percent": 4.0,
       "detail": "週上限 / リセット Dec 25 at 12:44 AM JST"
     },
     {
@@ -18,8 +18,8 @@
     },
     {
       "label": "Gemini",
-      "percent": 2.0,
-      "detail": "週上限 / リセット 12/19 14:02"
+      "percent": 0.0,
+      "detail": "週上限 / リセット 12/26 14:02"
     }
   ]
 }
